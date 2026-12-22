@@ -1,7 +1,7 @@
 # Frag16 other assets
 
 Third-party files that [Frag16](https://github.com/TautvydasDerzinskas/Frag16)'s builds need and that no longer have a
-dependable public download. Each set is a release of this repository, holding the original archives byte for byte. The
+dependable public download, or might lose it. Each set is a release of this repository. The
 build that fetches them pins each archive by its SHA-256, so a changed file fails the build rather than slip in.
 
 Maps are in a repository of their own, [frag16-maps](https://github.com/TautvydasDerzinskas/frag16-maps).
@@ -21,3 +21,12 @@ download it. Frag16 Server's build (`apps/server/native/zombie.py`) fetches both
 
 Zombie Plague is free software under the GNU General Public License, version 3 or later, with an exception for linking
 with the Half-Life engine and Valve's game libraries. The full terms are in `ZP_ReadMe.txt` inside `zp508.zip`.
+
+### `plugin-sources-2026-12-22`
+
+The source code Frag16 Server builds AMX Mod X, Metamod-P and War3FT from, unchanged, at the revisions Frag16's
+`apps/server/native/sources.json` pins with each archive's SHA-256. Unlike the original archives above, Frag16's
+`npm run pin:sources` made these from the projects' Git repositories. The release's notes list each archive's origin and
+the folders it keeps. Each project keeps its authors' copyright and licence notices.
+
+Never delete a release here: Frag16's builds, older ones too, download from them.
